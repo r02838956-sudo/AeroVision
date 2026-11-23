@@ -1,0 +1,11 @@
+.rinat{
+    border: 3px solid black;
+    width: 300px;
+    text-align: center;
+}
+.axa{
+    width: 100%;
+}
+.container{
+    display: flex;
+}
